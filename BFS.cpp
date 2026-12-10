@@ -50,6 +50,3 @@ int main() {
     t.BFS();
     return 0;
 }
-// wap or function to find the sum all nodes in a given binary tree
-// program to find if the given binary tree is complete 
-// program for level  order traversal 
