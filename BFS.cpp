@@ -26,7 +26,7 @@ public:
         Root->right->right = new Node('I');
         Root->right->right->left = new Node('H');
     }
-void BSF()
+void BFS()
 {
     if (Root == nullptr)
         return;
@@ -46,7 +46,10 @@ void BSF()
 
 int main() {
     tree<char> t;
-    cout << "BSF Traversal: ";
-    t.BSF();
+    cout << "BFS Traversal: ";
+    t.BFS();
     return 0;
 }
+// wap or function to find the sum all nodes in a given binary tree
+// program to find if the given binary tree is complete 
+// program for level  order traversal 
